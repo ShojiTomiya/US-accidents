@@ -1,0 +1,18 @@
+# Data
+US_Accidents_2017.csv
+*.csv
+
+# Shiny disk cache (auto-generated)
+cache/
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Renviron
+
+# OS
+.DS_Store
+Thumbs.db
